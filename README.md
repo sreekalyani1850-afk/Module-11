@@ -1,7 +1,6 @@
 # Module-11
 
-# Name: Joshna.M
-# Reference Number: 212225230118
+
 
 # EXP NO: 21 – C Program to Create a Function to Find the Greatest Number
 # Aim
